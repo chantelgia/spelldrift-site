@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Spelldrift Support</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; color: #1d1d1f; background: #fafafa; }
+  a { color: #0a6cff; }
+  header.bar { display: flex; align-items: center; justify-content: space-between; padding: 16px 24px; border-bottom: 1px solid #e8e8e8; background: #fff; }
+  .brand { font-weight: 800; letter-spacing: 3px; font-size: 18px; }
+  nav a { margin-left: 20px; color: #444; font-size: 15px; text-decoration: none; }
+  main { max-width: 720px; margin: 0 auto; padding: 40px 24px 80px; }
+  h1 { font-size: 32px; margin: 0 0 20px; }
+  h2 { font-size: 20px; margin: 30px 0 8px; }
+  .faq p { margin: 4px 0 0; }
+  footer { color: #6e6e73; font-size: 14px; margin-top: 44px; }
+</style>
+</head>
+<body>
+<header class="bar">
+  <span class="brand">SPELLDRIFT</span>
+  <nav><a href="index.html">Home</a><a href="privacy.html">Privacy</a></nav>
+</header>
+<main>
+  <h1>Support</h1>
+  <p>Need help with Spelldrift, found a bug, or have a suggestion? We'd love to hear from you.</p>
+  <p><strong>Email:</strong> <a href="mailto:hello@spelldrift.app">hello@spelldrift.app</a><br />
+  We read every message and usually reply within a couple of days.</p>
+
+  <h2>Frequently asked</h2>
+  <div class="faq">
+    <h2>How do I remove ads?</h2>
+    <p>On the home screen, tap <em>Remove Ads</em> for a one-time purchase. Already bought it on another device? Tap <em>Restore Purchases</em>.</p>
+
+    <h2>My scores aren't on the leaderboard.</h2>
+    <p>Leaderboards use Apple Game Center. Make sure you're signed in to Game Center in your iPhone's Settings.</p>
+
+    <h2>How do I turn off sound or haptics?</h2>
+    <p>Use the toggles on the home screen.</p>
+
+    <h2>Does Spelldrift collect my data?</h2>
+    <p>No account is needed and your game data stays on your device. See our <a href="privacy.html">Privacy Policy</a> for the full details.</p>
+  </div>
+
+  <footer>Outpost Boyz Game by Wise Guys Collective LLC · &copy; <span id="yr"></span></footer>
+</main>
+<script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Spelldrift — Find a word. Choose which way the board falls.</title>
+<meta name="description" content="Spelldrift is a word puzzle game for iPhone. A daily puzzle, endless practice, and Game Center leaderboards." />
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: #1d1d1f;
+    background: #fafafa;
+    line-height: 1.6;
+  }
+  a { color: #0a6cff; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  header.bar {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 16px 24px; border-bottom: 1px solid #e8e8e8; background: #fff;
+    position: sticky; top: 0;
+  }
+  .brand { font-weight: 800; letter-spacing: 3px; font-size: 18px; color: #1d1d1f; }
+  nav a { margin-left: 20px; color: #444; font-size: 15px; }
+  .hero {
+    max-width: 760px; margin: 0 auto; padding: 88px 24px 56px; text-align: center;
+  }
+  .wordmark { font-size: 54px; font-weight: 900; letter-spacing: 6px; margin: 0; }
+  .tag { font-size: 22px; color: #3a3a3c; margin: 20px 0 8px; }
+  .sub { font-size: 17px; color: #6e6e73; margin: 0; }
+  .store { margin-top: 32px; font-size: 15px; color: #6e6e73; }
+  .features {
+    max-width: 760px; margin: 0 auto; padding: 8px 24px 64px;
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px;
+  }
+  .card {
+    background: #fff; border: 1px solid #e8e8e8; border-radius: 14px; padding: 22px;
+  }
+  .card h3 { margin: 0 0 6px; font-size: 17px; }
+  .card p { margin: 0; color: #6e6e73; font-size: 15px; }
+  footer {
+    border-top: 1px solid #e8e8e8; background: #fff;
+    text-align: center; padding: 28px 24px; color: #6e6e73; font-size: 14px;
+  }
+  footer .links { margin-bottom: 8px; }
+  footer .links a { margin: 0 10px; }
+</style>
+</head>
+<body>
+  <header class="bar">
+    <span class="brand">SPELLDRIFT</span>
+    <nav>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1 class="wordmark">SPELLDRIFT</h1>
+    <p class="tag">Find a word. Choose which way the board falls.</p>
+    <p class="sub">A word puzzle game for iPhone.</p>
+    <p class="store">Coming soon to the App Store.</p>
+  </section>
+
+  <section class="features">
+    <div class="card">
+      <h3>Daily Rift</h3>
+      <p>One fresh board every day. Everyone plays the same puzzle.</p>
+    </div>
+    <div class="card">
+      <h3>Practice</h3>
+      <p>Endless hand-tuned boards whenever you want to play.</p>
+    </div>
+    <div class="card">
+      <h3>Leaderboards</h3>
+      <p>Compare scores with friends through Apple Game Center.</p>
+    </div>
+    <div class="card">
+      <h3>Play your way</h3>
+      <p>Sound, haptics, and app-icon options. Remove ads with a one-time purchase.</p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="links">
+      <a href="privacy.html">Privacy Policy</a> ·
+      <a href="support.html">Support</a> ·
+      <a href="mailto:hello@spelldrift.app">hello@spelldrift.app</a>
+    </div>
+    Outpost Boyz Game by Wise Guys Collective LLC · &copy; <span id="yr"></span>
+  </footer>
+  <script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+</body>
+</html>
