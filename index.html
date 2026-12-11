@@ -3,94 +3,195 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Spelldrift — Find a word. Choose which way the board falls.</title>
-<meta name="description" content="Spelldrift is a word puzzle game for iPhone. A daily puzzle, endless practice, and Game Center leaderboards." />
-<style>
-  :root { color-scheme: light; }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    color: #1d1d1f;
-    background: #fafafa;
-    line-height: 1.6;
-  }
-  a { color: #0a6cff; text-decoration: none; }
-  a:hover { text-decoration: underline; }
-  header.bar {
-    display: flex; align-items: center; justify-content: space-between;
-    padding: 16px 24px; border-bottom: 1px solid #e8e8e8; background: #fff;
-    position: sticky; top: 0;
-  }
-  .brand { font-weight: 800; letter-spacing: 3px; font-size: 18px; color: #1d1d1f; }
-  nav a { margin-left: 20px; color: #444; font-size: 15px; }
-  .hero {
-    max-width: 760px; margin: 0 auto; padding: 88px 24px 56px; text-align: center;
-  }
-  .wordmark { font-size: 54px; font-weight: 900; letter-spacing: 6px; margin: 0; }
-  .tag { font-size: 22px; color: #3a3a3c; margin: 20px 0 8px; }
-  .sub { font-size: 17px; color: #6e6e73; margin: 0; }
-  .store { margin-top: 32px; font-size: 15px; color: #6e6e73; }
-  .features {
-    max-width: 760px; margin: 0 auto; padding: 8px 24px 64px;
-    display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px;
-  }
-  .card {
-    background: #fff; border: 1px solid #e8e8e8; border-radius: 14px; padding: 22px;
-  }
-  .card h3 { margin: 0 0 6px; font-size: 17px; }
-  .card p { margin: 0; color: #6e6e73; font-size: 15px; }
-  footer {
-    border-top: 1px solid #e8e8e8; background: #fff;
-    text-align: center; padding: 28px 24px; color: #6e6e73; font-size: 14px;
-  }
-  footer .links { margin-bottom: 8px; }
-  footer .links a { margin: 0 10px; }
-</style>
+<title>Spelldrift — Daily Word Puzzle Game for iPhone & iPad</title>
+<meta name="description" content="Spelldrift is a daily word puzzle for iPhone and iPad. Trace words on a living board, then choose which way the board drifts. Free with endless practice, streaks, and Game Center leaderboards." />
+<link rel="canonical" href="https://www.spelldrift.app/" />
+<meta name="theme-color" content="#12203A" />
+
+<!-- Open Graph / Twitter -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Spelldrift" />
+<meta property="og:title" content="Spelldrift — Daily Word Puzzle for iPhone & iPad" />
+<meta property="og:description" content="Trace a word, then choose which way the board drifts. A fresh daily puzzle, endless practice, and Game Center leaderboards. Free on the App Store." />
+<meta property="og:url" content="https://www.spelldrift.app/" />
+<meta property="og:image" content="https://www.spelldrift.app/assets/og-image.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Spelldrift — Daily Word Puzzle for iPhone & iPad" />
+<meta name="twitter:description" content="Trace a word, then choose which way the board drifts. A fresh daily puzzle, endless practice, and Game Center leaderboards." />
+<meta name="twitter:image" content="https://www.spelldrift.app/assets/og-image.jpg" />
+
+<link rel="icon" href="/assets/favicon.png" type="image/png" />
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+<link rel="stylesheet" href="/assets/site.css" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "Spelldrift",
+  "url": "https://www.spelldrift.app/",
+  "image": "https://www.spelldrift.app/assets/og-image.jpg",
+  "description": "A daily word puzzle for iPhone and iPad. Trace words on a living board, then choose which way the board drifts.",
+  "applicationCategory": "GameApplication",
+  "genre": "Word Puzzle",
+  "operatingSystem": "iOS",
+  "gamePlatform": ["iPhone", "iPad"],
+  "author": { "@type": "Organization", "name": "Outpost Boyz" },
+  "publisher": { "@type": "Organization", "name": "Wise Guys Collective, LLC" },
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "Spelldrift gameplay preview",
+  "description": "See Spelldrift in action: trace a word on the board, then choose which way the letters drift.",
+  "thumbnailUrl": "https://www.spelldrift.app/assets/poster.jpg",
+  "contentUrl": "https://www.spelldrift.app/assets/preview.mp4",
+  "uploadDate": "2026-12-10",
+  "publisher": { "@type": "Organization", "name": "Outpost Boyz" }
+}
+</script>
 </head>
 <body>
-  <header class="bar">
-    <span class="brand">SPELLDRIFT</span>
+
+<header class="bar">
+  <div class="inner">
+    <a class="brand" href="/"><img src="/assets/favicon.png" alt="Spelldrift icon" />SPELLDRIFT</a>
     <nav>
-      <a href="support.html">Support</a>
-      <a href="privacy.html">Privacy</a>
+      <a class="nav-hide" href="#features">Features</a>
+      <a class="nav-hide" href="#screens">Screenshots</a>
+      <a href="/blog/">Blog</a>
+      <a href="/support.html">Support</a>
+      <a class="cta" href="https://apps.apple.com/us/app/spelldrift/id6843915529">Get the app</a>
     </nav>
-  </header>
+  </div>
+</header>
 
-  <section class="hero">
-    <h1 class="wordmark">SPELLDRIFT</h1>
-    <p class="tag">Find a word. Choose which way the board falls.</p>
-    <p class="sub">A word puzzle game for iPhone.</p>
-    <p class="store">Coming soon to the App Store.</p>
-  </section>
+<section class="hero">
+  <div class="inner">
+    <div class="copy">
+      <span class="eyebrow">New on the App Store</span>
+      <h1>Find a word.<br />Then choose which way the board <span class="amb">drifts.</span></h1>
+      <p class="lead">Spelldrift is a daily word puzzle with a twist: trace a word on a living board, then slide the letters the way you want. One fresh puzzle a day, endless practice, and Game Center leaderboards.</p>
+      <div class="cta-row">
+        <a class="btn-appstore" href="https://apps.apple.com/us/app/spelldrift/id6843915529">
+          <svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M16.37 1.43c.02 1.06-.37 2.08-1.07 2.86-.73.82-1.9 1.46-3.03 1.37-.14-1.02.4-2.1 1.06-2.82.72-.8 1.98-1.4 3.04-1.41zM20.3 17.2c-.54 1.26-.8 1.82-1.5 2.93-.98 1.56-2.37 3.5-4.08 3.52-1.52.01-1.91-.99-3.97-.98-2.06.01-2.49 1-4.01.98-1.71-.02-3.02-1.78-4-3.33-2.76-4.36-3.05-9.47-1.35-12.19 1.21-1.93 3.12-3.06 4.92-3.06 1.83 0 2.98 1 4.49 1 1.47 0 2.36-1 4.48-1 1.6 0 3.3.87 4.51 2.38-3.97 2.17-3.33 7.83.98 9.78z"/></svg>
+          <span class="t"><small>Download on the</small><span>App Store</span></span>
+        </a>
+      </div>
+      <p class="note">Free · In-App Purchases · iPhone &amp; iPad · Ages 4+</p>
+    </div>
+    <div class="phone">
+      <video src="/assets/preview.mp4" poster="/assets/poster.jpg" autoplay muted loop playsinline preload="metadata"></video>
+    </div>
+  </div>
+</section>
 
-  <section class="features">
-    <div class="card">
-      <h3>Daily Rift</h3>
-      <p>One fresh board every day. Everyone plays the same puzzle.</p>
+<section class="section section-dark" id="features">
+  <div class="container">
+    <h2>A word game that moves</h2>
+    <p class="sub">Easy to learn in one tap, with a drift mechanic you won't find in any other word game.</p>
+    <div class="features">
+      <div class="feature">
+        <div class="ic">✦</div>
+        <h3>A fresh Rift every day</h3>
+        <p>One new daily puzzle for everyone. Come back each day and keep your streak alive.</p>
+      </div>
+      <div class="feature">
+        <div class="ic">⇄</div>
+        <h3>Drift the board</h3>
+        <p>Play a word, then choose which way the board slides. New letters drop in to fill the gap — every move reshapes the puzzle.</p>
+      </div>
+      <div class="feature">
+        <div class="ic">◣</div>
+        <h3>Diagonals count</h3>
+        <p>Trace through any touching tiles, diagonals included. Long words unlock the drift direction, so the big finds pay off twice.</p>
+      </div>
+      <div class="feature">
+        <div class="ic">⚡</div>
+        <h3>Chain your streak</h3>
+        <p>Link words back-to-back to build combos and climb the score. Quick to pick up, hard to put down.</p>
+      </div>
+      <div class="feature">
+        <div class="ic">🏆</div>
+        <h3>Game Center leaderboards</h3>
+        <p>Post your best score and see how you stack up against friends — no account or sign-up required.</p>
+      </div>
+      <div class="feature">
+        <div class="ic">◐</div>
+        <h3>Play your way</h3>
+        <p>Sound, haptics, and switchable app icons. Prefer it quiet? One tap. Want it ad-free? A single $2.99 purchase, forever.</p>
+      </div>
     </div>
-    <div class="card">
-      <h3>Practice</h3>
-      <p>Endless hand-tuned boards whenever you want to play.</p>
-    </div>
-    <div class="card">
-      <h3>Leaderboards</h3>
-      <p>Compare scores with friends through Apple Game Center.</p>
-    </div>
-    <div class="card">
-      <h3>Play your way</h3>
-      <p>Sound, haptics, and app-icon options. Remove ads with a one-time purchase.</p>
-    </div>
-  </section>
+  </div>
+</section>
 
-  <footer>
-    <div class="links">
-      <a href="privacy.html">Privacy Policy</a> ·
-      <a href="support.html">Support</a> ·
-      <a href="mailto:hello@spelldrift.app">hello@spelldrift.app</a>
+<section class="section section-tint" id="screens">
+  <div class="container">
+    <h2>Take a look</h2>
+    <p class="sub">Spell on a living board, drift the letters, chase the daily, and learn as you go.</p>
+  </div>
+  <div class="gallery">
+    <div class="shot"><img src="/assets/ss-daily.jpg" alt="Spelldrift home screen with Resume Daily Rift, Practice, and Leaderboard" loading="lazy" /></div>
+    <div class="shot"><img src="/assets/ss-spell.jpg" alt="Dragging to spell a word on the Spelldrift board" loading="lazy" /></div>
+    <div class="shot"><img src="/assets/ss-drift.jpg" alt="Choosing which way the Spelldrift board drifts after playing a word" loading="lazy" /></div>
+    <div class="shot"><img src="/assets/ss-streak.jpg" alt="Building a score streak with combos in Spelldrift" loading="lazy" /></div>
+    <div class="shot"><img src="/assets/ss-howto.jpg" alt="Spelldrift how-to-play tip showing diagonals count" loading="lazy" /></div>
+  </div>
+  <p class="gallery-hint">← swipe to see more →</p>
+</section>
+
+<section class="section" id="blog">
+  <div class="container">
+    <h2>From the blog</h2>
+    <p class="sub">Tips, strategy, and the story behind the drift.</p>
+    <div class="posts">
+      <a class="post-card" href="/blog/how-to-play-spelldrift.html">
+        <span class="tag">Guide</span>
+        <h3>How to Play Spelldrift: A Beginner's Guide to the Drift</h3>
+        <p>New to Spelldrift? Learn the board, the drift mechanic, and the habits that separate a good run from a great one.</p>
+        <div class="meta">5 min read</div>
+      </a>
+      <a class="post-card" href="/blog/word-puzzle-strategy-tips.html">
+        <span class="tag">Strategy</span>
+        <h3>7 Strategy Tips to Score Higher in Spelldrift</h3>
+        <p>Chase diagonals, bank your drifts, and chain combos. Seven practical tips to push your daily score higher.</p>
+        <div class="meta">6 min read</div>
+      </a>
+      <a class="post-card" href="/blog/best-daily-word-games-2026.html">
+        <span class="tag">Roundup</span>
+        <h3>The Best Daily Word Games to Play in 2026</h3>
+        <p>Love a daily word habit? Here's where Spelldrift fits among the word games worth opening every morning.</p>
+        <div class="meta">7 min read</div>
+      </a>
     </div>
-    Outpost Boyz Game by Wise Guys Collective LLC · &copy; <span id="yr"></span>
-  </footer>
-  <script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+    <p style="text-align:center;margin-top:28px;"><a class="btn-amber" href="/blog/">Read the blog</a></p>
+  </div>
+</section>
+
+<section class="section section-dark" style="text-align:center;">
+  <div class="container">
+    <h2>Ready to find your first word?</h2>
+    <p class="sub">Free to play, with a fresh puzzle waiting today.</p>
+    <a class="btn-appstore" style="justify-content:center;margin:0 auto;" href="https://apps.apple.com/us/app/spelldrift/id6843915529">
+      <svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M16.37 1.43c.02 1.06-.37 2.08-1.07 2.86-.73.82-1.9 1.46-3.03 1.37-.14-1.02.4-2.1 1.06-2.82.72-.8 1.98-1.4 3.04-1.41zM20.3 17.2c-.54 1.26-.8 1.82-1.5 2.93-.98 1.56-2.37 3.5-4.08 3.52-1.52.01-1.91-.99-3.97-.98-2.06.01-2.49 1-4.01.98-1.71-.02-3.02-1.78-4-3.33-2.76-4.36-3.05-9.47-1.35-12.19 1.21-1.93 3.12-3.06 4.92-3.06 1.83 0 2.98 1 4.49 1 1.47 0 2.36-1 4.48-1 1.6 0 3.3.87 4.51 2.38-3.97 2.17-3.33 7.83.98 9.78z"/></svg>
+      <span class="t"><small>Download on the</small><span>App Store</span></span>
+    </a>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="links">
+    <a href="/">Home</a> ·
+    <a href="/blog/">Blog</a> ·
+    <a href="/support.html">Support</a> ·
+    <a href="/privacy.html">Privacy</a> ·
+    <a href="mailto:hello@spelldrift.app">hello@spelldrift.app</a>
+  </div>
+  <div class="fine">An Outpost Boyz game by Wise Guys Collective, LLC · &copy; <span id="yr"></span></div>
+</footer>
+<script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
 </body>
 </html>
